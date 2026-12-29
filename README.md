@@ -1,24 +1,26 @@
-<p align="center">
-  <img src="./assets/header.svg" width="100%" alt="StarWink0712" />
-</p>
+# Hi, I'm OgawaAya 👋
 
-<h1 align="center">Hi, I'm <a href="https://github.com/StarWink0712">OgawaAya</a> 👋</h1>
+I'm a backend engineer on the TikTok Ads team. I work with Java and Go and contribute to AI agent runtimes and workflow orchestration in Python.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=42&amp;lines=Image+Processing;Ground-Penetrating+Radar;AI+for+Futures+Research" alt="Image Processing · Ground-Penetrating Radar · AI for Futures Research" />
-</p>
+## Open source contributions
 
-<p align="center">
-  <a href="https://github.com/StarWink0712"><img src="https://img.shields.io/badge/GitHub-StarWink0712-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub: StarWink0712" /></a>
-  <img src="https://img.shields.io/badge/UESTC-238636?style=flat-square" alt="UESTC" />
-  <img src="https://img.shields.io/badge/TikTok_Ads-58A6FF?style=flat-square" alt="TikTok Ads" />
-</p>
+**[ByteDance · DeerFlow](https://github.com/bytedance/deer-flow)** [![DeerFlow stars](https://img.shields.io/github/stars/bytedance/deer-flow?style=flat-square&label=stars)](https://github.com/bytedance/deer-flow/stargazers) · [**Merged PR #9490**](https://github.com/bytedance/deer-flow/pull/9490)
 
-<p align="center">
-  I work on the <strong>TikTok Ads</strong> team. I studied at the <strong>University of Electronic Science and Technology of China (UESTC)</strong>, and my research focuses on <strong>image processing</strong>.
-</p>
+I fixed a bug that could stop long-running agents early. DeerFlow now calculates the LangGraph step budget from the active middleware chain and enforces the turn limit across goal continuations.
 
----
+**[Apache Airflow](https://github.com/apache/airflow)** [![Airflow stars](https://img.shields.io/github/stars/apache/airflow?style=flat-square&label=stars)](https://github.com/apache/airflow/stargazers) · [**Open PR #79023**](https://github.com/apache/airflow/pull/79023)
+
+I reproduced a race condition that could rerun an async deadline callback when Airflow couldn't serialize its result. My patch reports the failure in the same sync cycle as trigger completion and adds regression tests.
+
+**[LangChain · Deep Agents](https://github.com/langchain-ai/deepagents)** · [Design discussion #7588](https://github.com/langchain-ai/deepagents/issues/7588#issuecomment-8181526925)
+
+I proposed running QuickJS in a separate process while keeping tool execution in the parent process.
+
+## Featured project
+
+### [TIDE-Agent-Tutorial](https://github.com/StarWink0712/TIDE-Agent-Tutorial)
+
+An eight-chapter tutorial in Chinese that follows a futures research agent as it builds a dashboard, compares contracts, and remembers user preferences. Explore tool calls, memory, and task recovery through annotated source code and offline exercises that run without an API key.
 
 ### Languages & Tools
 
@@ -33,38 +35,29 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="42" height="42" alt="Git" />
 </p>
 
-### Selected Projects
+### Background
 
-**[gprMax Workbench](https://github.com/StarWink0712/gprmax-workbench-en)**
+I studied at the University of Electronic Science and Technology of China (UESTC). My research focuses on image processing.
 
-A browser-based workspace for ground-penetrating radar simulations. Build 2D and 3D models, run gprMax locally, and visualize the resulting radar scans.
-
-**TIDE · AI-Assisted Futures Trading Platform**
-
-An AI assistant for futures market research. Ask it to compare contracts, analyze price spreads, and turn the results into interactive dashboards and research reports.
-
-<p align="right"><a href="https://github.com/StarWink0712?tab=repositories">View all repositories →</a></p>
-
----
-
-### GitHub Overview
+<details>
+<summary>GitHub activity</summary>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-    <img src="./assets/stats-light.svg" width="49%" alt="GitHub statistics" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StarWink0712/StarWink0712/main/assets/stats-dark.svg" />
+    <img src="https://raw.githubusercontent.com/StarWink0712/StarWink0712/main/assets/stats-light.svg" width="49%" alt="GitHub statistics" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg" />
-    <img src="./assets/languages-light.svg" width="49%" alt="Languages in public repositories" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StarWink0712/StarWink0712/main/assets/languages-dark.svg" />
+    <img src="https://raw.githubusercontent.com/StarWink0712/StarWink0712/main/assets/languages-light.svg" width="49%" alt="Languages in public repositories" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-contribution-grid-snake-dark.svg" />
-    <img src="./assets/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StarWink0712/StarWink0712/main/assets/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/StarWink0712/StarWink0712/main/assets/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution graph" />
   </picture>
 </p>
 
-<p align="center"><samp>Thanks for stopping by.</samp></p>
+</details>
